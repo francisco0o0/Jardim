@@ -1,0 +1,12 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Jardim para você</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<main id="scroll"><div id="stage"><img src="garden-closed.jpg" alt="Jardim de lírios ao entardecer"><img id="full" src="garden-open.jpg" alt=""><svg id="svg" viewBox="0 0 1672 941"></svg></div></main>
+<div id="petals" aria-hidden="true"></div>
+<section id="intro"><svg viewBox="-60 -60 120 120" width="110" aria-hidden="true"><use href="#lily"/></svg><h1>Jardim para você</h1><p>Preparei um pequeno lugar onde cada flor guarda um pedacinho do que eu gostaria de te dizer.</p><button id="enter">Entrar no jardim</button></section>
+<p id="msg" aria-live="polite" hidden></p>
+<section id="final" hidden><svg id="bouquet" viewBox="0 0 500 520" aria-label="Buquê de lírios rosas"></svg><div><button id="surprise">Uma última surpresa</button><button id="see" class="soft">Ver o jardim</button></div></section>
+<section id="letter" hidden><div id="env"><i></i><article><p>Obrigado por ter sido parte da minha vida, você nunca vai deixar de ser especial para mim.</p><p>Feliz aniversário Anny 💜</p></article><b></b></div><button id="close" class="soft">Fechar</button></section>
+<nav hidden><button id="play">Pausar</button><input id="vol" type="range" min="0" max="1" step=".05" value=".6" aria-label="Volume"><button id="memo">Lembranças</button><button id="gift" hidden>Presente</button><button id="replay">Reviver o jardim</button></nav>
+<dialog id="book"><h2>Lembranças</h2><ol id="list"></ol><button id="ok">Voltar</button><button id="reset" class="soft">Reiniciar tudo</button></dialog>
+<audio id="music" src="musica.mp3" loop preload="auto"></audio>
+<script src="script.js"></script></body></html>
